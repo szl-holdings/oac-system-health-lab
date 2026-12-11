@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-szl-holo-space-v2="oac-system-health-lab">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -150,6 +150,7 @@
     @media(prefers-reduced-motion:reduce) { .score-fill { transition:none; } }
     @media(forced-colors:active) { .signal-lens { display:none; } .scope { display:block; } .card { border:1px solid CanvasText; background:Canvas; color:CanvasText; } .primary-button,.small-button { border:1px solid ButtonText; background:ButtonFace; color:ButtonText; } :focus-visible { outline:3px solid Highlight; } .score-track,.score-fill { border:1px solid CanvasText; } }
   </style>
+  <link rel="stylesheet" href="./szl-holo-v2.css" data-szl-holo-space-asset="style-v2" />
 </head>
 <body>
   <a class="skip-link" href="#workspace">Skip to health lab</a>
@@ -476,5 +477,6 @@
     el("refresh-identity").addEventListener("click", refreshIdentity);
     refreshIdentity();
   </script>
+  <script src="./szl-holo-v2.js" defer data-szl-holo-space-asset="script-v2"></script>
 </body>
 </html>
