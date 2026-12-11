@@ -150,6 +150,8 @@
     @media(prefers-reduced-motion:reduce) { .score-fill { transition:none; } }
     @media(forced-colors:active) { .signal-lens { display:none; } .scope { display:block; } .card { border:1px solid CanvasText; background:Canvas; color:CanvasText; } .primary-button,.small-button { border:1px solid ButtonText; background:ButtonFace; color:ButtonText; } :focus-visible { outline:3px solid Highlight; } .score-track,.score-fill { border:1px solid CanvasText; } }
   </style>
+  <meta name="szl-space-slug" content="oac-system-health-lab" data-szl-space-holo-v2="true" />
+  <link rel="stylesheet" href="./szl-space-hologram.css" data-szl-space-holo-v2="style" />
 </head>
 <body>
   <a class="skip-link" href="#workspace">Skip to health lab</a>
@@ -476,5 +478,6 @@
     el("refresh-identity").addEventListener("click", refreshIdentity);
     refreshIdentity();
   </script>
+  <script src="./szl-space-hologram.js" defer data-szl-space-holo-v2="script"></script>
 </body>
 </html>
