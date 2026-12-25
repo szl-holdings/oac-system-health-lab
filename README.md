@@ -1,23 +1,30 @@
-# oac-system-health-lab (GitHub backing repo: WIRED)
+# oac-system-health-lab (GitHub backing repo: PARTIAL MIRROR)
 
-Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/oac-system-health-lab](https://huggingface.co/spaces/SZLHOLDINGS/oac-system-health-lab), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
+This repository is a source-reference snapshot of the Hugging Face Space [SZLHOLDINGS/oac-system-health-lab](https://huggingface.co/spaces/SZLHOLDINGS/oac-system-health-lab), created during the estate wiring lap on 2026-12-08. It is not a complete Docker build context or a qualified replica of the live Space.
 
 ## Scope and data boundary
 
 The demonstrated scope is synthetic-only: fixed synthetic operational telemetry models are explored through bounded stateless inputs. Clinical or sensitive data must not be submitted.
 
-## Run it
+## Canonical local execution and build
 
-- ```bash
-docker build -t oac-system-health-lab . && docker run -p 7860:7860 oac-system-health-lab
+Use the [canonical application directory in Forge at revision `e10eb66ef95595fd55e9f71b26b1295e8a3a8f47`](https://github.com/szl-holdings/szl-forge/tree/e10eb66ef95595fd55e9f71b26b1295e8a3a8f47/spaces/oac-system-health-lab), not this partial mirror. That revision contains the Dockerfile and UI contract test missing here, as well as its license. From a checkout of that exact Forge revision, enter `spaces/oac-system-health-lab` and follow its [local execution and tests](https://github.com/szl-holdings/szl-forge/tree/e10eb66ef95595fd55e9f71b26b1295e8a3a8f47/spaces/oac-system-health-lab#local-execution-and-tests):
+
+```bash
+python -I -B app.py --host 127.0.0.1 --port 7860
+python -I -B -m unittest discover -s tests -p "test_*.py" -v
 ```
-- Live instance: https://huggingface.co/spaces/SZLHOLDINGS/oac-system-health-lab
+
+Run these commands separately. Python 3.11–3.14 is the documented local runtime. The [canonical Dockerfile](https://github.com/szl-holdings/szl-forge/blob/e10eb66ef95595fd55e9f71b26b1295e8a3a8f47/spaces/oac-system-health-lab/Dockerfile) is the Docker build entry point for that directory. No container build, live deployment or parity qualification is asserted by this README correction. Without a legitimate publisher-supplied exact source binding, local readiness and scoring remain unavailable; do not invent one.
+
+- Live Space listing: https://huggingface.co/spaces/SZLHOLDINGS/oac-system-health-lab
 
 ## Alignment facts
 
-- Text files mirrored from the Space tree: 31
-- Skipped (binary or >256KB): Dockerfile, LICENSE, tests/ui_contract.cjs. Binaries remain on the Space; nothing was fabricated to fill them.
+- Historical wiring receipt reported 31 text files mirrored from the Space tree.
+- The historical wiring receipt listed Dockerfile, LICENSE and tests/ui_contract.cjs as skipped. At the inspected mirror revision, LICENSE is present; Dockerfile and tests/ui_contract.cjs are absent. Do not infer their file types or reason for omission from the historic list.
 - Alignment receipt: SZLHOLDINGS/wave-logs mesh/2026-12-08/ouroboros/github-wiring-lap/
+- The preserved Space card below describes the canonical application and historical observations, not this mirror's runnable state. Follow canonical instructions above.
 
 ## Original backing README (verbatim, preserved)
 
