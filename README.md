@@ -281,7 +281,7 @@ Artwork: SZL Orbit · © 2026 SZL Holdings / Stephen Lutar · [CC BY 4.0](https:
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/oac-system-health-lab](https://huggingface.co/SZLHOLDINGS/oac-system-health-lab)
+- **Repo:** [SZLHOLDINGS/oac-system-health-lab](https://huggingface.co/spaces/SZLHOLDINGS/oac-system-health-lab)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
