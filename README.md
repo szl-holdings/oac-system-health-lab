@@ -124,7 +124,7 @@ Canonical application source is
 The fixed model and kernel come from that repository's
 `clinical-gateway/huggingface/model/oac-system-health-v1` package. The release
 manifest identifies its immutable artifact source and the pinned
-[model](https://huggingface.co/SZLHOLDINGS/oac-system-health-v1) and
+model (`SZLHOLDINGS/oac-system-health-v1`, access required) and
 [synthetic dataset](https://huggingface.co/datasets/SZLHOLDINGS/oac-clinical-transport-observability-synthetic)
 revisions. The app's source revision is separately supplied by the governed
 publisher in the nonsecret `SZL_GITHUB_SOURCE_REVISION` variable.
